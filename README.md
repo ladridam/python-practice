@@ -11,6 +11,8 @@ exercises/
 ├── number_systems/  # Number-base conversions
 ├── oop/             # Classes and object-oriented practice
 └── sorting/         # Sorting examples
+microservice-architecture/
+├── demo/
 ```
 
 Run an exercise from the repository root, for example:
